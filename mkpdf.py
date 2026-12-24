@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 import qrcode
 
 URL = 'https://yukitchy.github.io/carola-alberto-akiba-day/'
-UA = {'User-Agent': 'carola-route-sheet/1.0 (icchan417@gmail.com)'}
+UA = {'User-Agent': 'carola-route-sheet/1.0 (japantour@muse.ai)'}
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '.mapcache'); os.makedirs(CACHE, exist_ok=True)
 
 # ---- data -------------------------------------------------------------------------------------
